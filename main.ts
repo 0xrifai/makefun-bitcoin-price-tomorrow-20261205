@@ -8,7 +8,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // cascading: forced long liquidations plus thin weekend books push the
 // close into the $41k liquidity pocket before buyers step back in.
 const entry =
-  "Bitcoin closes at $41,250 tomorrow: the 11% flush is still cascading through forced long liquidations, and thin weekend books let sellers push price into the $41,000 liquidity pocket before buyers step in.";
+  "Bitcoin closes at $41,250 tomorrow: the 11% flush keeps cascading through forced long liquidations, and thin weekend books let sellers drive price into the $41,000 liquidity pocket before buyers step in.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
